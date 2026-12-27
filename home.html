@@ -1,0 +1,13 @@
+
+<h2>Student Notes Portal</h2>
+
+<a href="/upload">Upload Notes</a>
+
+<h3>Available Notes</h3>
+
+{% for note in notes %}
+    <p>
+        {{ note[1] }} - {{ note[2] }}
+        <a href="/download/{{ note[3] }}">Download</a>
+    </p>
+{% endfor %}
